@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --mp-bg: #F7F6F1;
+    --mp-sidebar: #EBF1E8;
+    --mp-surface: #FFFFFF;
+    --mp-surface-alt: #F1F4EE;
+    --mp-border: #DDE4DA;
+    --mp-text: #132117;
+    --mp-text-muted: #526356;
+    --mp-accent: #1B4332;
+    --mp-accent-hover: #2D6A4F;
+    --mp-olive: #5C6F56;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .dark {
+    --mp-bg: #0C1710;
+    --mp-sidebar: #111F16;
+    --mp-surface: #16271C;
+    --mp-surface-alt: #1C3124;
+    --mp-border: #253D2E;
+    --mp-text: #EDF2EE;
+    --mp-text-muted: #98AE9E;
+    --mp-accent: #40916C;
+    --mp-accent-hover: #52B788;
+    --mp-olive: #87A384;
+  }
+
+  html,
+  body {
+    background-color: var(--mp-bg);
+    color: var(--mp-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(92, 111, 86, 0.28);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(92, 111, 86, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

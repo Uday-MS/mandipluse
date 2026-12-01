@@ -1,0 +1,2194 @@
+{
+  "generatedAt": "2026-12-01T12:13:37.774Z",
+  "bucketName": "mandipulse-data",
+  "dataRoot": "data",
+  "summary": {
+    "totalFilesOnDisk": 28,
+    "totalBytesOnDisk": 230598996,
+    "totalSizeHuman": "219.92 MB",
+    "parquetFilesPresent": 11,
+    "parquetBytesOnDisk": 194289942,
+    "parquetTotalRows": 17807963,
+    "parquetCleanedRows": 17794454,
+    "expectedYears": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "presentYears": [
+      2001,
+      2002,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2026
+    ],
+    "missingYears": [
+      2003,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "missingPartitionFiles": [
+      "data/raw/parquet/mandi_daily_2003.parquet",
+      "data/raw/parquet/mandi_daily_2012.parquet",
+      "data/raw/parquet/mandi_daily_2013.parquet",
+      "data/raw/parquet/mandi_daily_2014.parquet",
+      "data/raw/parquet/mandi_daily_2015.parquet",
+      "data/raw/parquet/mandi_daily_2016.parquet",
+      "data/raw/parquet/mandi_daily_2017.parquet",
+      "data/raw/parquet/mandi_daily_2018.parquet",
+      "data/raw/parquet/mandi_daily_2019.parquet",
+      "data/raw/parquet/mandi_daily_2020.parquet",
+      "data/raw/parquet/mandi_daily_2021.parquet",
+      "data/raw/parquet/mandi_daily_2022.parquet",
+      "data/raw/parquet/mandi_daily_2023.parquet",
+      "data/raw/parquet/mandi_daily_2024.parquet",
+      "data/raw/parquet/mandi_daily_2025.parquet"
+    ],
+    "schemaConsistentAcrossParquet": true,
+    "schemaInconsistencies": [],
+    "corruptedFiles": [],
+    "emptyFiles": [
+      "data/raw/attribution/hf_LICENSE"
+    ]
+  },
+  "duckdbTables": [
+    {
+      "table": "arrivals_monthly",
+      "rowCount": 158969
+    },
+    {
+      "table": "commodity_monthly_summary",
+      "rowCount": 167363
+    },
+    {
+      "table": "crop_calendar",
+      "rowCount": 980
+    },
+    {
+      "table": "duplicate_audit",
+      "rowCount": 1
+    },
+    {
+      "table": "etl_operations_log",
+      "rowCount": 6
+    },
+    {
+      "table": "market_directory",
+      "rowCount": 4906
+    },
+    {
+      "table": "market_summary",
+      "rowCount": 5817
+    },
+    {
+      "table": "missing_value_audit",
+      "rowCount": 1
+    },
+    {
+      "table": "msp_schedules",
+      "rowCount": 353
+    },
+    {
+      "table": "naming_variations",
+      "rowCount": 6
+    },
+    {
+      "table": "price_distribution_bins",
+      "rowCount": 10
+    },
+    {
+      "table": "recent_observations",
+      "rowCount": 2000
+    },
+    {
+      "table": "state_yearly_summary",
+      "rowCount": 317
+    },
+    {
+      "table": "yearly_coverage",
+      "rowCount": 11
+    }
+  ],
+  "entries": [
+    {
+      "fileName": "mandipulse.duckdb",
+      "sourcePath": "data/processed/mandipulse.duckdb",
+      "destinationObjectPath": "agmarknet/cleaned/mandipulse.duckdb",
+      "fileFormat": "duckdb",
+      "datasetType": "duckdb_warehouse",
+      "fileSizeBytes": 9711616,
+      "fileSizeHuman": "9.26 MB",
+      "sha256": "feba42baeac37a07fda045f06b9d993e441b6103d609e05c9e4f819581bc73b7",
+      "yearCoverage": "Aggregated 2001–2026 (from 11 available Parquet partitions)",
+      "rowCount": 340740,
+      "columnNames": [
+        "arrivals_monthly",
+        "commodity_monthly_summary",
+        "crop_calendar",
+        "duplicate_audit",
+        "etl_operations_log",
+        "market_directory",
+        "market_summary",
+        "missing_value_audit",
+        "msp_schedules",
+        "naming_variations",
+        "price_distribution_bins",
+        "recent_observations",
+        "state_yearly_summary",
+        "yearly_coverage"
+      ],
+      "schema": [
+        {
+          "name": "arrivals_monthly",
+          "type": "TABLE (158969 rows)"
+        },
+        {
+          "name": "commodity_monthly_summary",
+          "type": "TABLE (167363 rows)"
+        },
+        {
+          "name": "crop_calendar",
+          "type": "TABLE (980 rows)"
+        },
+        {
+          "name": "duplicate_audit",
+          "type": "TABLE (1 rows)"
+        },
+        {
+          "name": "etl_operations_log",
+          "type": "TABLE (6 rows)"
+        },
+        {
+          "name": "market_directory",
+          "type": "TABLE (4906 rows)"
+        },
+        {
+          "name": "market_summary",
+          "type": "TABLE (5817 rows)"
+        },
+        {
+          "name": "missing_value_audit",
+          "type": "TABLE (1 rows)"
+        },
+        {
+          "name": "msp_schedules",
+          "type": "TABLE (353 rows)"
+        },
+        {
+          "name": "naming_variations",
+          "type": "TABLE (6 rows)"
+        },
+        {
+          "name": "price_distribution_bins",
+          "type": "TABLE (10 rows)"
+        },
+        {
+          "name": "recent_observations",
+          "type": "TABLE (2000 rows)"
+        },
+        {
+          "name": "state_yearly_summary",
+          "type": "TABLE (317 rows)"
+        },
+        {
+          "name": "yearly_coverage",
+          "type": "TABLE (11 rows)"
+        }
+      ]
+    },
+    {
+      "fileName": "commodities.csv.gz",
+      "sourcePath": "data/raw/agmarknet/commodities.csv.gz",
+      "destinationObjectPath": "agmarknet/raw/reference/commodities.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "agmarknet_support",
+      "fileSizeBytes": 84870,
+      "fileSizeHuman": "82.88 KB",
+      "sha256": "523983d686c9daa366ed066a33449411c7ecd932969e8915a9b9233c8b90a06d",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 605,
+      "columnNames": [
+        "id",
+        "cmdt_name",
+        "cmdt_group_id",
+        "cmdt_group",
+        "image_path",
+        "status",
+        "arrival_unit",
+        "price_unit",
+        "is_msp",
+        "notificationdate",
+        "sequence",
+        "comm_code",
+        "importance",
+        "remarks",
+        "flag",
+        "varieties",
+        "grades",
+        "image_name",
+        "cmdt_type",
+        "cmd_type_code",
+        "cmdt_code_add",
+        "languages",
+        "arrival_unit_name",
+        "price_unit_name"
+      ],
+      "schema": [
+        {
+          "name": "id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "cmdt_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cmdt_group_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "cmdt_group",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "image_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "BIGINT"
+        },
+        {
+          "name": "arrival_unit",
+          "type": "BIGINT"
+        },
+        {
+          "name": "price_unit",
+          "type": "BIGINT"
+        },
+        {
+          "name": "is_msp",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "notificationdate",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "sequence",
+          "type": "BIGINT"
+        },
+        {
+          "name": "comm_code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "importance",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "remarks",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "flag",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "varieties",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "grades",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "image_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cmdt_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cmd_type_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cmdt_code_add",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "languages",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "arrival_unit_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "price_unit_name",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "commodity_crosswalk.csv",
+      "sourcePath": "data/raw/agmarknet/commodity_crosswalk.csv",
+      "destinationObjectPath": "agmarknet/raw/reference/commodity_crosswalk.csv",
+      "fileFormat": "csv",
+      "datasetType": "agmarknet_support",
+      "fileSizeBytes": 1497,
+      "fileSizeHuman": "1.46 KB",
+      "sha256": "356b8320a8531ca45c9a1be2f3b2a1c79cb227a0e8e23869ca3d771763dac021",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 23,
+      "columnNames": [
+        "agmarknet_id",
+        "agmarknet_commodity",
+        "upag_apy_crop",
+        "upag_msp_crop",
+        "upag_wpi_crop",
+        "msp_season",
+        "arrival_to_production_factor",
+        "note"
+      ],
+      "schema": [
+        {
+          "name": "agmarknet_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "agmarknet_commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "upag_apy_crop",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "upag_msp_crop",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "upag_wpi_crop",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "msp_season",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "arrival_to_production_factor",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "note",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "commodity_groups.csv.gz",
+      "sourcePath": "data/raw/agmarknet/commodity_groups.csv.gz",
+      "destinationObjectPath": "agmarknet/raw/reference/commodity_groups.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "agmarknet_support",
+      "fileSizeBytes": 2152,
+      "fileSizeHuman": "2.10 KB",
+      "sha256": "514f631c80c439419fd98874db83b9f331adda1fb5eeecf95ab1c52c6eda5253",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 16,
+      "columnNames": [
+        "id",
+        "cmdt_grp_name",
+        "cmdt_grp_desc",
+        "status",
+        "group_code",
+        "languages"
+      ],
+      "schema": [
+        {
+          "name": "id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "cmdt_grp_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cmdt_grp_desc",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "BIGINT"
+        },
+        {
+          "name": "group_code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "languages",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "market_directory.csv.gz",
+      "sourcePath": "data/raw/agmarknet/market_directory.csv.gz",
+      "destinationObjectPath": "agmarknet/raw/reference/market_directory.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "agmarknet_support",
+      "fileSizeBytes": 163822,
+      "fileSizeHuman": "159.98 KB",
+      "sha256": "c836e2e04ded98e736b6880f287f2f03b3a03b3d30367dc101bbc09d0b2ffbcf",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 4906,
+      "columnNames": [
+        "id",
+        "mkt_name",
+        "mkt_address",
+        "mkt_category",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "api_allowed_market",
+        "mkt_area_served",
+        "status"
+      ],
+      "schema": [
+        {
+          "name": "id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "mkt_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "mkt_address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "mkt_category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "state_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "district_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "district_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "api_allowed_market",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "mkt_area_served",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    {
+      "fileName": "state_crosswalk.csv",
+      "sourcePath": "data/raw/agmarknet/state_crosswalk.csv",
+      "destinationObjectPath": "agmarknet/raw/reference/state_crosswalk.csv",
+      "fileFormat": "csv",
+      "datasetType": "agmarknet_support",
+      "fileSizeBytes": 841,
+      "fileSizeHuman": "841 B",
+      "sha256": "0e860b9a7e5827ba1c876fa355c0ad01b6aabe1e1a245346faf5496d658ec9f3",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 37,
+      "columnNames": [
+        "agmarknet_state",
+        "upag_state"
+      ],
+      "schema": [
+        {
+          "name": "agmarknet_state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "upag_state",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "state_monthly.csv.gz",
+      "sourcePath": "data/raw/agmarknet/state_monthly.csv.gz",
+      "destinationObjectPath": "arrivals/state_monthly.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "arrivals",
+      "fileSizeBytes": 1936045,
+      "fileSizeHuman": "1.85 MB",
+      "sha256": "6155a6af952b26ebe7431654e4219141f5a07ab03eed0de873d99c4971258ee9",
+      "yearCoverage": "2019-01 to 2026-11",
+      "rowCount": 206267,
+      "columnNames": [
+        "month",
+        "commodity_id",
+        "commodity",
+        "group",
+        "state",
+        "arrivals_t",
+        "price_rs_qtl"
+      ],
+      "schema": [
+        {
+          "name": "month",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "commodity_id",
+          "type": "BIGINT"
+        },
+        {
+          "name": "commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "group",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "arrivals_t",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "price_rs_qtl",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    {
+      "fileName": "arrivals_DATA_LICENSE.md",
+      "sourcePath": "data/raw/attribution/arrivals_DATA_LICENSE.md",
+      "destinationObjectPath": "metadata/attribution/arrivals_DATA_LICENSE.md",
+      "fileFormat": "markdown",
+      "datasetType": "metadata_attribution",
+      "fileSizeBytes": 922,
+      "fileSizeHuman": "922 B",
+      "sha256": "fa6bbff0b0822a9b07af6baae46c051d337a93c77fb2a4f51faa99000bb52b92",
+      "yearCoverage": "Documentation / License",
+      "rowCount": 17,
+      "columnNames": [],
+      "schema": []
+    },
+    {
+      "fileName": "arrivals_DATA_SOURCES.md",
+      "sourcePath": "data/raw/attribution/arrivals_DATA_SOURCES.md",
+      "destinationObjectPath": "metadata/attribution/arrivals_DATA_SOURCES.md",
+      "fileFormat": "markdown",
+      "datasetType": "metadata_attribution",
+      "fileSizeBytes": 4039,
+      "fileSizeHuman": "3.94 KB",
+      "sha256": "b90e1bb21e9ce938489d52360f5914b66efcdfe2c0159b6596cb67cacab7c739",
+      "yearCoverage": "Documentation / License",
+      "rowCount": 53,
+      "columnNames": [],
+      "schema": []
+    },
+    {
+      "fileName": "hf_LICENSE",
+      "sourcePath": "data/raw/attribution/hf_LICENSE",
+      "destinationObjectPath": "metadata/attribution/hf_LICENSE",
+      "fileFormat": "text",
+      "datasetType": "metadata_attribution",
+      "fileSizeBytes": 0,
+      "fileSizeHuman": "0 B",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "yearCoverage": "Documentation / License",
+      "rowCount": 0,
+      "columnNames": [],
+      "schema": []
+    },
+    {
+      "fileName": "hf_README.md",
+      "sourcePath": "data/raw/attribution/hf_README.md",
+      "destinationObjectPath": "metadata/attribution/hf_README.md",
+      "fileFormat": "markdown",
+      "datasetType": "metadata_attribution",
+      "fileSizeBytes": 2390,
+      "fileSizeHuman": "2.33 KB",
+      "sha256": "b0c6fc2265a988ec5e9be95fed6a677fd7e156e9fc7804fa9197e313aba8f7ae",
+      "yearCoverage": "Documentation / License",
+      "rowCount": 67,
+      "columnNames": [],
+      "schema": []
+    },
+    {
+      "fileName": "bolbhav_mandis.csv",
+      "sourcePath": "data/raw/geo/bolbhav_mandis.csv",
+      "destinationObjectPath": "metadata/geo/bolbhav_mandis.csv",
+      "fileFormat": "csv",
+      "datasetType": "metadata_geo",
+      "fileSizeBytes": 292750,
+      "fileSizeHuman": "285.89 KB",
+      "sha256": "0474bad655f81cd1ef6f56fb8e456ec4d81c011943cface2f10bee482ead2075",
+      "yearCoverage": "Reference lookup",
+      "rowCount": 4062,
+      "columnNames": [
+        "Mandi Name - Agmark",
+        "Mandi Name (Hi)",
+        "District ID",
+        "District Name - Agmark",
+        "State Name",
+        "Source"
+      ],
+      "schema": [
+        {
+          "name": "Mandi Name - Agmark",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Mandi Name (Hi)",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District ID",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District Name - Agmark",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "State Name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Source",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "india_states.geojson",
+      "sourcePath": "data/raw/geo/india_states.geojson",
+      "destinationObjectPath": "metadata/geo/india_states.geojson",
+      "fileFormat": "geojson",
+      "datasetType": "metadata_geo",
+      "fileSizeBytes": 23017977,
+      "fileSizeHuman": "21.95 MB",
+      "sha256": "48769e32911313a4e741ebcdfb1359bd73ba7be3123cfad1bd10b3edf6e3d4cb",
+      "yearCoverage": "India State Boundaries (36 features)",
+      "rowCount": 36,
+      "columnNames": [
+        "ID_0",
+        "ISO",
+        "NAME_0",
+        "ID_1",
+        "NAME_1"
+      ],
+      "schema": [
+        {
+          "name": "ID_0",
+          "type": "JSON_PROPERTY"
+        },
+        {
+          "name": "ISO",
+          "type": "JSON_PROPERTY"
+        },
+        {
+          "name": "NAME_0",
+          "type": "JSON_PROPERTY"
+        },
+        {
+          "name": "ID_1",
+          "type": "JSON_PROPERTY"
+        },
+        {
+          "name": "NAME_1",
+          "type": "JSON_PROPERTY"
+        }
+      ]
+    },
+    {
+      "fileName": "mandi_daily_2001.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2001.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2001.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 127671,
+      "fileSizeHuman": "124.68 KB",
+      "sha256": "4d2b87cffaef1f9f728db561ec4e192c6696213b25f20cedd711c47b75cede49",
+      "yearCoverage": "2001-01-10 to 2001-12-31",
+      "rowCount": 11603,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2001,
+        "readable": true,
+        "rowCount": 11603,
+        "cleanedRowCount": 11602,
+        "invalidPriceCount": 0,
+        "outlierCount": 1,
+        "duplicateKeyCount": 0,
+        "minDate": "2001-01-10",
+        "maxDate": "2001-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 1,
+          "Max_Price": 3,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2002.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2002.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2002.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 2983807,
+      "fileSizeHuman": "2.85 MB",
+      "sha256": "ba31028b3df1dc8368f357a837d24187128009f4d582a7f209b52d1536554fc4",
+      "yearCoverage": "2002-01-01 to 2002-12-31",
+      "rowCount": 299930,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2002,
+        "readable": true,
+        "rowCount": 299930,
+        "cleanedRowCount": 299876,
+        "invalidPriceCount": 0,
+        "outlierCount": 54,
+        "duplicateKeyCount": 0,
+        "minDate": "2002-01-01",
+        "maxDate": "2002-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 51829,
+          "Max_Price": 50724,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2004.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2004.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2004.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 8411294,
+      "fileSizeHuman": "8.02 MB",
+      "sha256": "31e45f78f50753215fac13c85142b82add5976978c0944e745dc2bab1c288119",
+      "yearCoverage": "2004-01-01 to 2004-12-31",
+      "rowCount": 802338,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2004,
+        "readable": true,
+        "rowCount": 802338,
+        "cleanedRowCount": 802318,
+        "invalidPriceCount": 0,
+        "outlierCount": 20,
+        "duplicateKeyCount": 0,
+        "minDate": "2004-01-01",
+        "maxDate": "2004-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 24864,
+          "Max_Price": 17913,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2005.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2005.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2005.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 11549187,
+      "fileSizeHuman": "11.01 MB",
+      "sha256": "970ec6f96df007f3ec94e88148c7c02f2be2dd86dc2c7511afca9c600cb73bcf",
+      "yearCoverage": "2005-01-01 to 2005-12-31",
+      "rowCount": 1073626,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2005,
+        "readable": true,
+        "rowCount": 1073626,
+        "cleanedRowCount": 1073623,
+        "invalidPriceCount": 0,
+        "outlierCount": 3,
+        "duplicateKeyCount": 0,
+        "minDate": "2005-01-01",
+        "maxDate": "2005-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 5351,
+          "Max_Price": 666,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2006.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2006.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2006.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 22187260,
+      "fileSizeHuman": "21.16 MB",
+      "sha256": "daf72178dc342de8b7b9578d3bea63817fa64e10c58a2e84bc7796d61c92dbec",
+      "yearCoverage": "2006-01-01 to 2006-12-31",
+      "rowCount": 1993050,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2006,
+        "readable": true,
+        "rowCount": 1993050,
+        "cleanedRowCount": 1990775,
+        "invalidPriceCount": 0,
+        "outlierCount": 2275,
+        "duplicateKeyCount": 0,
+        "minDate": "2006-01-01",
+        "maxDate": "2006-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 24519,
+          "Max_Price": 21121,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2007.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2007.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2007.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 26222459,
+      "fileSizeHuman": "25.01 MB",
+      "sha256": "787f542e9474763c393ded00742839bf484e923e41776a2d100d0ec219d2f2ad",
+      "yearCoverage": "2007-01-01 to 2007-12-31",
+      "rowCount": 2378705,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2007,
+        "readable": true,
+        "rowCount": 2378705,
+        "cleanedRowCount": 2376316,
+        "invalidPriceCount": 0,
+        "outlierCount": 2389,
+        "duplicateKeyCount": 0,
+        "minDate": "2007-01-01",
+        "maxDate": "2007-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 58996,
+          "Max_Price": 58377,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2008.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2008.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2008.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 28224903,
+      "fileSizeHuman": "26.92 MB",
+      "sha256": "560d4547d24f374f89928ed83e9616113ec6e0ef83d8ffb963cf5fe5b0c069ee",
+      "yearCoverage": "2008-01-01 to 2008-12-31",
+      "rowCount": 2575390,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2008,
+        "readable": true,
+        "rowCount": 2575390,
+        "cleanedRowCount": 2572895,
+        "invalidPriceCount": 0,
+        "outlierCount": 2495,
+        "duplicateKeyCount": 0,
+        "minDate": "2008-01-01",
+        "maxDate": "2008-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 93412,
+          "Max_Price": 95087,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2009.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2009.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2009.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 27397790,
+      "fileSizeHuman": "26.13 MB",
+      "sha256": "dc1a2e45da3d2c2895ad9f0cb065891b3febd318ef8db69ce7b2c979c1fd6834",
+      "yearCoverage": "2009-01-01 to 2009-12-31",
+      "rowCount": 2483395,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2009,
+        "readable": true,
+        "rowCount": 2483395,
+        "cleanedRowCount": 2480808,
+        "invalidPriceCount": 0,
+        "outlierCount": 2587,
+        "duplicateKeyCount": 0,
+        "minDate": "2009-01-01",
+        "maxDate": "2009-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 108853,
+          "Max_Price": 105015,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2010.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2010.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2010.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 29244808,
+      "fileSizeHuman": "27.89 MB",
+      "sha256": "c02a9c71582ba5b826e10d0c85d0c1b8b5a08ce4a97bc5d5431bdad27f1d96e0",
+      "yearCoverage": "2010-01-01 to 2010-12-31",
+      "rowCount": 2708429,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2010,
+        "readable": true,
+        "rowCount": 2708429,
+        "cleanedRowCount": 2706476,
+        "invalidPriceCount": 0,
+        "outlierCount": 1953,
+        "duplicateKeyCount": 0,
+        "minDate": "2010-01-01",
+        "maxDate": "2010-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 216637,
+          "Max_Price": 213067,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2011.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2011.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2011.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 31388847,
+      "fileSizeHuman": "29.93 MB",
+      "sha256": "5378367662f94d7a3fbc750c803a2ca071e1740889db583e7e8debcd5335370b",
+      "yearCoverage": "2011-01-01 to 2011-12-31",
+      "rowCount": 2899187,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2011,
+        "readable": true,
+        "rowCount": 2899187,
+        "cleanedRowCount": 2897872,
+        "invalidPriceCount": 0,
+        "outlierCount": 1315,
+        "duplicateKeyCount": 0,
+        "minDate": "2011-01-01",
+        "maxDate": "2011-12-31",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 218754,
+          "Max_Price": 215188,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "mandi_daily_2026.parquet",
+      "sourcePath": "data/raw/parquet/mandi_daily_2026.parquet",
+      "destinationObjectPath": "agmarknet/raw/parquet/mandi_daily_2026.parquet",
+      "fileFormat": "parquet",
+      "datasetType": "agmarknet_parquet",
+      "fileSizeBytes": 6551916,
+      "fileSizeHuman": "6.25 MB",
+      "sha256": "3f768db13bf083749611bc12d4766cf04ab4b307e30429f05794552ad6ea8fe2",
+      "yearCoverage": "2026-01-01 to 2026-04-21",
+      "rowCount": 582310,
+      "columnNames": [
+        "State",
+        "District",
+        "Market",
+        "Commodity",
+        "Variety",
+        "Grade",
+        "Arrival_Date",
+        "Min_Price",
+        "Max_Price",
+        "Modal_Price",
+        "Commodity_Code"
+      ],
+      "schema": [
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Market",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Commodity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Variety",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Grade",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Arrival_Date",
+          "type": "DATE"
+        },
+        {
+          "name": "Min_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Max_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Modal_Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Commodity_Code",
+          "type": "BIGINT"
+        }
+      ],
+      "integrity": {
+        "year": 2026,
+        "readable": true,
+        "rowCount": 582310,
+        "cleanedRowCount": 581893,
+        "invalidPriceCount": 0,
+        "outlierCount": 417,
+        "duplicateKeyCount": 0,
+        "minDate": "2026-01-01",
+        "maxDate": "2026-04-21",
+        "nullCounts": {
+          "State": 0,
+          "District": 0,
+          "Market": 0,
+          "Commodity": 0,
+          "Variety": 0,
+          "Grade": 0,
+          "Arrival_Date": 0,
+          "Min_Price": 7,
+          "Max_Price": 0,
+          "Modal_Price": 0,
+          "Commodity_Code": 0
+        }
+      }
+    },
+    {
+      "fileName": "apy_state.csv.gz",
+      "sourcePath": "data/raw/upag/apy_state.csv.gz",
+      "destinationObjectPath": "msp/supporting/apy_state.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "msp",
+      "fileSizeBytes": 1072577,
+      "fileSizeHuman": "1.02 MB",
+      "sha256": "a62f9e9e79d6c7fa3b55fb6fde3f285999ff73f3e9ff3f4821ad4212c1e1c331",
+      "yearCoverage": "1997-98 to 2025-26",
+      "rowCount": 173967,
+      "columnNames": [
+        "RecordType",
+        "Location Granularity",
+        "Country",
+        "State Code",
+        "State",
+        "State Sort Key",
+        "Crop Year Code",
+        "Crop Year",
+        "Estimation Cycle Code",
+        "Estimation Cycle",
+        "Estimation Cycle Sort Key",
+        "Season Code",
+        "Season",
+        "Season Sort Key",
+        "Crop Code",
+        "Crop",
+        "Crop Sort Key",
+        "Crop Category Code",
+        "Crop Category",
+        "Crop Category Sort Key",
+        "Crop Sub-Category Code",
+        "Crop Sub-Category",
+        "Crop Sub-Category Sort Key",
+        "Value",
+        "Unit Of Measure",
+        "Metric",
+        "Latest Estimate"
+      ],
+      "schema": [
+        {
+          "name": "RecordType",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Location Granularity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "State Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "State Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Year Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Year",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Estimation Cycle Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Estimation Cycle",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Estimation Cycle Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Season Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Season",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Season Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Category Code",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop Category Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Crop Sub-Category Code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop Sub-Category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop Sub-Category Sort Key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Unit Of Measure",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Metric",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Latest Estimate",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    {
+      "fileName": "crop_calendar.csv.gz",
+      "sourcePath": "data/raw/upag/crop_calendar.csv.gz",
+      "destinationObjectPath": "crop-calendars/crop_calendar.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "crop_calendar",
+      "fileSizeBytes": 7435,
+      "fileSizeHuman": "7.26 KB",
+      "sha256": "231e608ad9bc5b732e59f0ccad5c9e73f805a85368a9762348e8e7ed1abe37c8",
+      "yearCoverage": "Pan-India seasonal crop cycles",
+      "rowCount": 980,
+      "columnNames": [
+        "stateID",
+        "state",
+        "cropID",
+        "crops",
+        "season",
+        "primaryCategory",
+        "secondaryCategory",
+        "tertiaryCategory",
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec"
+      ],
+      "schema": [
+        {
+          "name": "stateID",
+          "type": "BIGINT"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cropID",
+          "type": "BIGINT"
+        },
+        {
+          "name": "crops",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "season",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "primaryCategory",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "secondaryCategory",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tertiaryCategory",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "jan",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feb",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "mar",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "apr",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "may",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "jun",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "jul",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "aug",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sep",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "oct",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "nov",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "dec",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "fci_procurement.csv.gz",
+      "sourcePath": "data/raw/upag/fci_procurement.csv.gz",
+      "destinationObjectPath": "msp/supporting/fci_procurement.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "msp",
+      "fileSizeBytes": 3996,
+      "fileSizeHuman": "3.90 KB",
+      "sha256": "e1355c7ccb187c618a36fb6a809b21ab992fc08e3b815acb8604a1976f86d942",
+      "yearCoverage": "2016-17 to 2025-26",
+      "rowCount": 363,
+      "columnNames": [
+        "statename",
+        "cropname",
+        "seasonname",
+        "years",
+        "valuess",
+        "metrics",
+        "marketing_seasons",
+        "qtyuom"
+      ],
+      "schema": [
+        {
+          "name": "statename",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cropname",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "seasonname",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "years",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valuess",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "metrics",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "marketing_seasons",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "qtyuom",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "fileName": "msp.csv.gz",
+      "sourcePath": "data/raw/upag/msp.csv.gz",
+      "destinationObjectPath": "msp/msp.csv.gz",
+      "fileFormat": "csv.gz",
+      "datasetType": "msp",
+      "fileSizeBytes": 6125,
+      "fileSizeHuman": "5.98 KB",
+      "sha256": "60ce2ef0bc19236d7958b476b9db6c1252d26f38da361f0cec81c68005994447",
+      "yearCoverage": "2013-14 to 2026-27",
+      "rowCount": 1003,
+      "columnNames": [
+        "Country",
+        "Crop",
+        "Season",
+        "Year",
+        "Value",
+        "UOM",
+        "Metric",
+        "Crop Category"
+      ],
+      "schema": [
+        {
+          "name": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Season",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Year",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Metric",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Crop Category",
+          "type": "VARCHAR"
+        }
+      ]
+    }
+  ]
+}

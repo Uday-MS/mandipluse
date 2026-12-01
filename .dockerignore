@@ -1,0 +1,23 @@
+node_modules/
+dist/
+build/
+coverage/
+.git/
+.aistudio/
+.playwright-cli/
+artifacts/
+logs/
+tmp/
+*.log
+.env*
+!.env.example
+
+# Exclude all raw datasets, DuckDB warehouses, and training notebooks from deployment images
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.csv
+*.csv.gz
+*.geojson
+*.ipynb

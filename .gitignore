@@ -1,0 +1,22 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Heavy datasets & analytical warehouse (stored externally in GCS / built locally)
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.csv.gz
+*.geojson
+*.ipynb
+.playwright-cli/
+artifacts/
+logs/
+tmp/
+
